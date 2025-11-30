@@ -1,0 +1,101 @@
+# ==================== Eclipse ====================
+bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+
+# ==================== IntelliJ IDEA ====================
+out/
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# ==================== Gradle ====================
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# ==================== Forge MDK ====================
+forge*changelog.txt
+CREDITS.txt
+run/
+logs/
+crash-reports/
+
+# ==================== Minecraft ====================
+saves/
+screenshots/
+resourcepacks/
+shaderpacks/
+config/
+mods/
+*.log
+
+# ==================== Operating System ====================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ==================== compiler ====================
+# VSCode
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# ==================== Temp ====================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# ==================== Conmpile ====================
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# ==================== Scripts ====================
+scripts/
+
+# ==================== Design ====================
+docs/
+
+# ==================== Others ====================
+eclipse/
+*.diff
+*.patch

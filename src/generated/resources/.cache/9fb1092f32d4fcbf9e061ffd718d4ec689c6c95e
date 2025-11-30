@@ -1,0 +1,9 @@
+// 1.20.1	2025-11-29T11:37:11.4839642	Recipes
+dc8bb03762c0479c0b6ba16aba4f6d47990ab955 data/feastrip/advancements/recipes/food/golden_bread.json
+fd8d66ff9ddc3427864c7a9870fe77f506b4adb9 data/feastrip/advancements/recipes/food/golden_bread_from_smelting.json
+14a573257d2cb46db276eddd66e2e5d0cb788dd1 data/feastrip/advancements/recipes/food/golden_bread_from_smoking.json
+386d2294c4523d780cb5f515132910bf4de7e225 data/feastrip/advancements/recipes/misc/wax.json
+2d9659d5a45a8c9cd5d6002ba71ce543f511a0fe data/feastrip/recipes/golden_bread.json
+20d844e09b367530a4571a2e7c81b0a56471f0cb data/feastrip/recipes/golden_bread_from_smelting.json
+2550b1f74feaff19c7dea04b27c8b645e9be1525 data/feastrip/recipes/golden_bread_from_smoking.json
+cb7617672b5f097ac96b00e800f83ac15ba299f9 data/feastrip/recipes/wax.json

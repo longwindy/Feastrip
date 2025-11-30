@@ -1,0 +1,15 @@
+// 1.20.1	2025-11-30T11:54:34.7385682	Tags for minecraft:item mod id feastrip
+67277dbdee1ece0ba5ff0d1a1e7e356537328d81 data/forge/tags/items/cheese.json
+d40b57cf6a8c1a28335d0fc54b52c977d270f73f data/forge/tags/items/crops/onion.json
+d6285113bebcf8468d465fa1352b91babd2cd535 data/forge/tags/items/crops/rice.json
+36d1a39fdd99db09e092327c85a416234be4b828 data/forge/tags/items/crops/strawberry.json
+d6b0c2d0ab78cdcd693efd324a703f7de0838419 data/forge/tags/items/crops/tomato.json
+67277dbdee1ece0ba5ff0d1a1e7e356537328d81 data/forge/tags/items/dairy.json
+4a9da57c2786b7371f34dfb00a19f37058dbb417 data/forge/tags/items/foods.json
+36d1a39fdd99db09e092327c85a416234be4b828 data/forge/tags/items/fruits.json
+36d1a39fdd99db09e092327c85a416234be4b828 data/forge/tags/items/fruits/strawberry.json
+d6285113bebcf8468d465fa1352b91babd2cd535 data/forge/tags/items/grains.json
+d6285113bebcf8468d465fa1352b91babd2cd535 data/forge/tags/items/grains/rice.json
+95a4c7981bbf56bfd3f3bcfbb683e3e4a315b858 data/forge/tags/items/vegetables.json
+d40b57cf6a8c1a28335d0fc54b52c977d270f73f data/forge/tags/items/vegetables/onion.json
+d6b0c2d0ab78cdcd693efd324a703f7de0838419 data/forge/tags/items/vegetables/tomato.json
